@@ -30,4 +30,4 @@ RUN apt-get update \
 VOLUME /config
 EXPOSE 7878
 
-CMD["/opt/Radarr/Radarr", "--nobrowser", "--data=/config"]
+CMD ["/opt/Radarr/Radarr", "--nobrowser", "--data=/config"]
